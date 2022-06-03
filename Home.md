@@ -7,9 +7,10 @@
 > 정의한 컨벤션이나 규칙을 기록합니다.
 
   - 코딩 컨벤션/가이드
-    - 예) C++ core guideline 사용 [C++ core guideline](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+    - 예) [C++ core guideline](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) 사용
   - commit 규칙
-  - 체크리스트 등
+  - 체크리스트
+  - 등
 
 
 # 요구사항
